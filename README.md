@@ -71,14 +71,6 @@ Download the binary (or archive, or package), `checksums.txt` and
    gh attestation verify netavark-linux-amd64 --repo podman-container-tools-community/netavark
    ```
 
-Releases up to v2.1.0 were built before this repository moved here from the
-`containers-community` organization: verify those with `containers-community` in place of
-`podman-container-tools-community` in the identity and in `--repo`. Their packages are
-signed with the containers-community key (fingerprint
-`B9D5 3525 D52C 03C8 56ED 38D3 54CB 7EDE 7DE7 72B1`), later ones with the key of the
-[distribution](https://github.com/podman-container-tools-community/distribution)
-repository.
-
 `netavark version` shows the upstream commit and the build target
 (`x86_64-unknown-linux-musl` or `aarch64-unknown-linux-musl`). Every release has an SBOM
 per archive (`<archive>.sbom.json`), listing the crates from `Cargo.lock`.
